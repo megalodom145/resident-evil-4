@@ -1,0 +1,90 @@
+/* Efeito de rolagem suave */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url('imagens/fundo_inicial.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.75);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.conteudo {
+    color: white;
+    max-width: 800px;
+    margin-left: 60px;
+    padding: 40px 0;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #e63946;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+img {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* --- BOTÕES COM BRILHO --- */
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 12px 25px;
+    background-color: #e63946; /* Vermelho original */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(230, 57, 70, 0.6); /* Brilho vermelho */
+    transition: 0.4s;
+}
+
+.botao:hover {
+    background-color: #ff8c00; /* Laranja no hover */
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.8); /* Brilho laranja */
+    transform: scale(1.05);
+}
+
+/* Personagens */
+.personagem {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+    gap: 20px;
+}
+
+.personagem.reverso {
+    flex-direction: row-reverse;
+}
+
+.personagem img {
+    width: 250px;
+    margin: 0;
+}
+
+.texto {
+    max-width: 450px;
+}
